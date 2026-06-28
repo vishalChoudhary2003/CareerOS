@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="{{ css_path }}">
+</head>
+<body>
+<div class="resume">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1 class="name">{{ resume.personal_info.name }}</h1>
+    <div class="contact">
+      <span>{{ resume.personal_info.email }}</span>
+      <span class="sep">|</span>
+      <span>{{ resume.personal_info.phone }}</span>
+      <span class="sep">|</span>
+      <span>{{ resume.personal_info.location }}</span>
+      {% if resume.personal_info.linkedin %}
+      <span class="sep">|</span>
+      <span>{{ resume.personal_info.linkedin }}</span>
+      {% endif %}
+      {% if resume.personal_info.github %}
+      <span class="sep">|</span>
+      <span>{{ resume.personal_info.github }}</span>
+      {% endif %}
+    </div>
+  </header>
+
+  <!-- SUMMARY -->
+  {% if resume.summary %}
+  <section class="section">
+    <h2 class="section-title">Professional Summary</h2>
+    <div class="section-line"></div>
+    <p class="summary">{{ resume.summary }}</p>
+  </section>
+  {% endif %}
+
+  <!-- SKILLS -->
+  {% if resume.skills %}
+  <section class="section">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="section-line"></div>
+    <div class="skills-grid">
+      {% for skill in resume.skills %}
+      <span class="skill-tag">{{ skill }}</span>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- EXPERIENCE -->
+  {% if resume.experience %}
+  <section class="section">
+    <h2 class="section-title">Experience</h2>
+    <div class="section-line"></div>
+    {% for exp in resume.experience %}
+    <div class="entry">
+      <div class="entry-header">
+        <div class="entry-left">
+          <span class="entry-title">{{ exp.title }}</span>
+          <span class="entry-company"> — {{ exp.company }}</span>
+        </div>
+        <div class="entry-right">
+          <span class="entry-date">{{ exp.start_date }} – {{ exp.end_date }}</span>
+          <span class="entry-location"> | {{ exp.location }}</span>
+        </div>
+      </div>
+      <ul class="bullets">
+        {% for bullet in exp.bullets %}
+        <li>{{ bullet }}</li>
+        {% endfor %}
+      </ul>
+      {% if exp.technologies %}
+      <div class="tech-line">
+        <strong>Technologies:</strong> {{ exp.technologies | join(", ") }}
+      </div>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <!-- PROJECTS -->
+  {% if resume.projects %}
+  <section class="section">
+    <h2 class="section-title">Projects</h2>
+    <div class="section-line"></div>
+    {% for proj in resume.projects %}
+    <div class="entry">
+      <div class="entry-header">
+        <div class="entry-left">
+          <span class="entry-title">{{ proj.name }}</span>
+          {% if proj.url %}
+          <span class="entry-url"> | {{ proj.url }}</span>
+          {% endif %}
+        </div>
+        <div class="entry-right">
+          <span class="tech-badge">{{ proj.technologies | join(" · ") }}</span>
+        </div>
+      </div>
+      <p class="proj-desc">{{ proj.description }}</p>
+      <ul class="bullets">
+        {% for bullet in proj.bullets %}
+        <li>{{ bullet }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <!-- EDUCATION -->
+  {% if resume.education %}
+  <section class="section">
+    <h2 class="section-title">Education</h2>
+    <div class="section-line"></div>
+    {% for edu in resume.education %}
+    <div class="entry">
+      <div class="entry-header">
+        <div class="entry-left">
+          <span class="entry-title">{{ edu.degree }}</span>
+          <span class="entry-company"> — {{ edu.institution }}</span>
+        </div>
+        <div class="entry-right">
+          <span class="entry-date">{{ edu.start_year }} – {{ edu.end_year }}</span>
+          {% if edu.cgpa %}
+          <span class="entry-location"> | CGPA: {{ edu.cgpa }}</span>
+          {% endif %}
+        </div>
+      </div>
+      {% if edu.relevant_courses %}
+      <div class="tech-line">
+        <strong>Relevant Courses:</strong> {{ edu.relevant_courses | join(", ") }}
+      </div>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <!-- ACHIEVEMENTS -->
+  {% if resume.achievements %}
+  <section class="section">
+    <h2 class="section-title">Achievements</h2>
+    <div class="section-line"></div>
+    <ul class="bullets">
+      {% for ach in resume.achievements %}
+      <li>{{ ach }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <!-- CERTIFICATIONS -->
+  {% if resume.certifications %}
+  <section class="section">
+    <h2 class="section-title">Certifications</h2>
+    <div class="section-line"></div>
+    {% for cert in resume.certifications %}
+    <div class="cert-entry">
+      <span class="entry-title">{{ cert.name }}</span>
+      <span class="entry-company"> — {{ cert.issuer }}, {{ cert.year }}</span>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>ATS Score: {{ ats_score }}/100</span>
+    <span class="sep">|</span>
+    <span>Generated by CareerOS</span>
+    <span class="sep">|</span>
+    <span>{{ generated_at }}</span>
+  </footer>
+
+</div>
+</body>
+</html>
