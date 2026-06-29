@@ -1,0 +1,193 @@
+/* CareerOS Resume CSS — WeasyPrint compatible */
+
+@page {
+  size: A4;
+  margin: 1.5cm 1.8cm 1.5cm 1.8cm;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "DejaVu Sans", "Arial", sans-serif;
+  font-size: 9.5pt;
+  color: #1a1a1a;
+  line-height: 1.4;
+}
+
+.resume {
+  width: 100%;
+}
+
+/* ── HEADER ─────────────────────────────── */
+.header {
+  text-align: center;
+  margin-bottom: 10pt;
+  padding-bottom: 8pt;
+  border-bottom: 2pt solid #0A1628;
+}
+
+.name {
+  font-size: 20pt;
+  font-weight: bold;
+  color: #0A1628;
+  letter-spacing: 1pt;
+  margin-bottom: 4pt;
+}
+
+.contact {
+  font-size: 8.5pt;
+  color: #444;
+}
+
+.sep {
+  margin: 0 5pt;
+  color: #aaa;
+}
+
+/* ── SECTIONS ───────────────────────────── */
+.section {
+  margin-bottom: 10pt;
+}
+
+.section-title {
+  font-size: 10.5pt;
+  font-weight: bold;
+  color: #0A1628;
+  text-transform: uppercase;
+  letter-spacing: 0.8pt;
+  margin-bottom: 2pt;
+}
+
+.section-line {
+  height: 1pt;
+  background-color: #0A1628;
+  margin-bottom: 5pt;
+}
+
+/* ── SUMMARY ────────────────────────────── */
+.summary {
+  font-size: 9pt;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* ── SKILLS ─────────────────────────────── */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4pt;
+}
+
+.skill-tag {
+  background-color: #EBF4FF;
+  color: #0A1628;
+  border: 0.5pt solid #B8D4F0;
+  border-radius: 3pt;
+  padding: 1.5pt 6pt;
+  font-size: 8pt;
+  font-weight: 500;
+}
+
+/* ── ENTRIES ────────────────────────────── */
+.entry {
+  margin-bottom: 7pt;
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 2pt;
+}
+
+.entry-left {
+  flex: 1;
+}
+
+.entry-right {
+  text-align: right;
+  font-size: 8.5pt;
+  color: #555;
+  white-space: nowrap;
+  margin-left: 8pt;
+}
+
+.entry-title {
+  font-weight: bold;
+  font-size: 9.5pt;
+  color: #0A1628;
+}
+
+.entry-company {
+  font-size: 9pt;
+  color: #333;
+}
+
+.entry-date {
+  font-size: 8.5pt;
+  color: #555;
+}
+
+.entry-location {
+  font-size: 8.5pt;
+  color: #777;
+}
+
+.entry-url {
+  font-size: 8pt;
+  color: #2B6CB0;
+}
+
+.tech-badge {
+  font-size: 8pt;
+  color: #FF6B1A;
+  font-weight: 500;
+}
+
+/* ── BULLETS ────────────────────────────── */
+.bullets {
+  padding-left: 14pt;
+  margin-top: 2pt;
+}
+
+.bullets li {
+  font-size: 9pt;
+  color: #222;
+  margin-bottom: 2pt;
+  line-height: 1.4;
+}
+
+/* ── PROJECT DESCRIPTION ────────────────── */
+.proj-desc {
+  font-size: 8.5pt;
+  color: #555;
+  font-style: italic;
+  margin-bottom: 2pt;
+}
+
+/* ── TECH LINE ──────────────────────────── */
+.tech-line {
+  font-size: 8.5pt;
+  color: #444;
+  margin-top: 2pt;
+}
+
+/* ── CERTIFICATIONS ─────────────────────── */
+.cert-entry {
+  margin-bottom: 3pt;
+  font-size: 9pt;
+}
+
+/* ── FOOTER ─────────────────────────────── */
+.footer {
+  margin-top: 10pt;
+  padding-top: 5pt;
+  border-top: 0.5pt solid #ccc;
+  font-size: 7.5pt;
+  color: #999;
+  text-align: center;
+}

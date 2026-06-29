@@ -1,0 +1,122 @@
+{
+  "personal_info": {
+    "name": "Vishal Bedanand Choudhary",
+    "email": "your.email@gmail.com",
+    "phone": "+91-XXXXXXXXXX",
+    "location": "Mumbai, Maharashtra",
+    "linkedin": "linkedin.com/in/vishalchoudhary2003",
+    "github": "github.com/vishalChoudhary2003",
+    "portfolio": ""
+  },
+  "summary": "Full-Stack Developer and Computer Science Engineering student at Terna Engineering College, Mumbai (2023-2028). Passionate about building scalable web applications and AI-integrated systems. Experienced in Node.js, React, and Python with a focus on clean architecture and real-world problem solving.",
+  "education": [
+    {
+      "degree": "B.Tech Computer Science Engineering",
+      "institution": "Terna Engineering College",
+      "location": "Mumbai, Maharashtra",
+      "start_year": "2023",
+      "end_year": "2028",
+      "cgpa": null,
+      "relevant_courses": [
+        "Data Structures and Algorithms",
+        "Computer Organization and Architecture",
+        "Database Management Systems",
+        "Object Oriented Programming",
+        "Operating Systems",
+        "Computer Networks"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Research Associate",
+      "company": "Datum Works Private Limited",
+      "location": "Mumbai, Maharashtra",
+      "start_date": "2024",
+      "end_date": "Present",
+      "bullets": [
+        "Contributed to a London Business School funded research project involving data collection and analysis",
+        "Assisted in building data pipelines and processing structured datasets for academic research",
+        "Collaborated with cross-functional teams to deliver research deliverables on schedule"
+      ],
+      "technologies": ["Python", "Data Analysis", "Research"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "BookBuddy",
+      "description": "Full-stack enterprise library management system with AI chatbot integration",
+      "bullets": [
+        "Built a 4-tier role hierarchy system (Admin, Librarian, Member, Guest) with JWT authentication",
+        "Integrated Claude API chatbot for natural language book search and recommendations",
+        "Implemented fine management, borrow tracking, and return system with automated notifications",
+        "Designed RESTful APIs with Node.js and Express serving a vanilla HTML/CSS/JS frontend"
+      ],
+      "technologies": ["Node.js", "Express", "MySQL", "JWT", "Claude API", "HTML", "CSS", "JavaScript"],
+      "url": "https://github.com/vishalChoudhary2003/BookBuddy"
+    },
+    {
+      "name": "DarkShield AI",
+      "description": "AI-powered cybersecurity threat detection system - Top 10 at HACKUP 2026 Hackathon",
+      "bullets": [
+        "Developed real-time threat detection system using machine learning classification models",
+        "Achieved Top 10 placement at HACKUP 2026 Hackathon competing against 200+ teams",
+        "Built REST API backend with Python and Flask for real-time threat analysis",
+        "Designed intuitive dashboard for security teams to monitor and respond to threats"
+      ],
+      "technologies": ["Python", "Flask", "Machine Learning", "REST API", "JavaScript"],
+      "url": "https://github.com/vishalChoudhary2003/DarkShieldAI"
+    },
+    {
+      "name": "Madhubani Grain Store",
+      "description": "Inventory and billing management system for local grain store business",
+      "bullets": [
+        "Built complete inventory tracking system with stock alerts and purchase history",
+        "Implemented billing module with PDF invoice generation and payment tracking",
+        "Designed responsive UI using HTML, CSS and JavaScript for easy store staff use"
+      ],
+      "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "MySQL"],
+      "url": "https://github.com/vishalChoudhary2003/MadhubaniGrainStore"
+    },
+    {
+      "name": "CareerOS",
+      "description": "AI-powered career operating system for automated job discovery and application",
+      "bullets": [
+        "Built multi-source job scraper fetching from Internshala, RemoteOK with intelligent ranking",
+        "Designed modular connector architecture with BaseConnector abstraction for easy extensibility",
+        "Implemented retry logic with exponential backoff and comprehensive error handling",
+        "Developed ATS scoring engine and Claude API resume tailoring pipeline"
+      ],
+      "technologies": ["Python", "BeautifulSoup", "Pydantic", "Claude API", "Rich CLI"],
+      "url": "https://github.com/vishalChoudhary2003/CareerOS"
+    }
+  ],
+  "skills": [
+    "Python",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "React",
+    "HTML",
+    "CSS",
+    "MySQL",
+    "REST API",
+    "JWT",
+    "Git",
+    "GitHub",
+    "Claude API",
+    "BeautifulSoup",
+    "Pydantic",
+    "Flask",
+    "Machine Learning",
+    "Data Analysis",
+    "Linux",
+    "VS Code"
+  ],
+  "certifications": [],
+  "achievements": [
+    "Top 10 at HACKUP 2026 Hackathon (200+ competing teams)",
+    "Research Associate at Datum Works on London Business School funded project",
+    "Built and deployed BookBuddy — enterprise library system with Claude AI integration"
+  ]
+}
