@@ -1,0 +1,12 @@
+sources:
+  internshala: true
+  remoteok: true
+  wellfound: true
+
+filters:
+  location: "Mumbai"
+  skills:
+    - "Python"
+    - "Node.js"
+    - "JavaScript"
+  min_stipend: 5000

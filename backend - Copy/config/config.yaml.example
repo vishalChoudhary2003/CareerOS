@@ -1,0 +1,25 @@
+# CareerOS - Config Example
+# Copy this file to: backend/config/config.yaml
+# Then edit values below to match your preferences.
+
+# ─── Job Sources ─────────────────────────────────────
+# Set to false to disable a source
+sources:
+  internshala: true
+  remoteok: true
+  wellfound: true
+
+# ─── Search Filters ──────────────────────────────────
+filters:
+  # Preferred city (leave empty for all locations)
+  location: "Mumbai"
+
+  # Skills you want to match against job listings
+  skills:
+    - "Python"
+    - "Node.js"
+    - "JavaScript"
+    - "React"
+
+  # Minimum monthly stipend in INR (0 = no minimum)
+  min_stipend: 5000

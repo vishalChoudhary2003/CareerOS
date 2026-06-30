@@ -1,0 +1,7 @@
+2026-06-28 16:11:16,373 [INFO] backend.parsers.resume_parser: Resume parsed: Vishal Choudhary | 8 skills | 1 projects | 1 experience
+2026-06-28 16:11:16,425 [INFO] backend.scoring.ats_engine: ATS Score: 93.25/100 | Backend Developer Intern @ Tech Corp | Skills: 40.0/40
+2026-06-28 16:11:16,426 [INFO] backend.scoring.ats_engine: ATS Score: 93.25/100 | Backend Developer Intern @ Tech Corp | Skills: 40.0/40
+2026-06-28 16:11:16,427 [INFO] backend.scoring.ats_engine: ATS Score: 30.0/100 | DevOps Engineer @ Cloud Corp | Skills: 0.0/40
+2026-06-28 16:11:16,428 [INFO] backend.scoring.ats_engine: ATS Score: 93.25/100 | Backend Developer Intern @ Tech Corp | Skills: 40.0/40
+2026-06-28 16:11:16,429 [INFO] backend.scoring.ats_engine: ATS Score: 93.25/100 | Backend Developer Intern @ Tech Corp | Skills: 40.0/40
+2026-06-28 16:11:16,430 [INFO] backend.scoring.ats_engine: ATS Score: 93.25/100 | Backend Developer Intern @ Tech Corp | Skills: 40.0/40
